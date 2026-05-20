@@ -175,7 +175,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const observerOptions = {
     root: null,
     rootMargin: "0px",
-    threshold: 0.1 // Анімація тригериться, коли 10% контейнера зайшло в екран
+    threshold: 0.5 // Анімація тригериться, коли 10% контейнера зайшло в екран
   };
 
   const observer = new IntersectionObserver((entries, observer) => {
